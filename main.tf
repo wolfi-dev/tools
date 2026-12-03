@@ -6,7 +6,7 @@ terraform {
     }
     apko = {
       source  = "chainguard-dev/apko"
-      version = "1.2.32"
+      version = "1.2.33"
     }
     oci = {
       source  = "chainguard-dev/oci"
