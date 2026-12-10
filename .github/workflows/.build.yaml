@@ -30,7 +30,7 @@ jobs:
           terraform_wrapper: false
 
       # Setup local registry
-      - uses: chainguard-dev/actions/setup-registry@c66754a60e304cf975e46082140547262fbe76f4 # v1.8.4
+      - uses: chainguard-dev/actions/setup-registry@66cc166db82dbe7322a81f751e1208ec9ce7d96b # v1.8.5
         if: inputs.registry == ''
         with:
           port: 5000
