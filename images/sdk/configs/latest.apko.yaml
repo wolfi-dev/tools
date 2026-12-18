@@ -24,7 +24,6 @@ contents:
     - melange
     - mount
     - qemu
-    - spdx-tools-java
     - tree
     - wolfi-baselayout
     - wolfictl
