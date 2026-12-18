@@ -2,15 +2,15 @@ terraform {
   required_providers {
     cosign = {
       source  = "chainguard-dev/cosign"
-      version = "0.5.15"
+      version = "0.5.23"
     }
     apko = {
       source  = "chainguard-dev/apko"
-      version = "1.2.32"
+      version = "1.2.34"
     }
     oci = {
       source  = "chainguard-dev/oci"
-      version = "0.2.8"
+      version = "0.4.0"
     }
   }
 
@@ -96,9 +96,4 @@ module "static" {
   source            = "./images/static"
   target_repository = "${var.target_repository}/static"
   providers         = { apko.alpine = apko.alpine }
-}
-
-module "spdx-tools" {
-  source            = "./images/spdx-tools"
-  target_repository = "${var.target_repository}/spdx-tools"
 }

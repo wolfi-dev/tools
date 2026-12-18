@@ -90,13 +90,3 @@ jobs:
     with:
       image: busybox
       registry: ghcr.io/wolfi-dev
-
-  spdx-tools:
-    uses: $/.github/workflows/.build.yaml
-    permissions:
-      contents: read # Clone the repo in the reusable build workflow
-      id-token: write # Keyless image signing via cosign/OIDC
-      packages: write # Publish images to GHCR
-    with:
-      image: spdx-tools
-      registry: ghcr.io/wolfi-dev
